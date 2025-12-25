@@ -1,0 +1,430 @@
+# Astrological Ontology Configuration
+
+natures:
+  Agency:
+    description: "Drive, ability to act, assertion, initiation. High agency means being proactive and decisive."
+  Authority:
+    description: "Power, command, responsibility, hierarchy. High authority relates to leadership and governance."
+  Structure:
+    description: "Rules, boundaries, persistence, rigidity. High structure implies discipline and organization."
+  Expansion:
+    description: "Optimism, growth, abundance, faith. Related to opportunity and broadening horizons."
+  Intensity:
+    description: "Stress, conflict, pressure, endurance. High intensity drives struggle-based growth."
+  Harmony:
+    description: "Cooperation, beauty, agreement, pleasure. Relates to social and aesthetic balance."
+  Emotion:
+    description: "Sensitivity, feeling, mood, bonding. Relates to emotional responsiveness and attachment."
+  Cognition:
+    description: "Analysis, logic, communication. Relates to how information is processed and exchanged."
+  Identity:
+    description: "Selfhood, ego, personal presence. Relates to the sense of 'I' and individuality."
+  Transformation:
+    description: "Deep change, death-rebirth cycles, release. Relates to fundamental shifts in being."
+  Materiality:
+    description: "Practicality, physical focus, resources. Relates to the tangible world and survival."
+  Transcendence:
+    description: "Spirituality, dissolution, unity. Relates to going beyond the individual self."
+
+planets:
+  Sun:
+    description: "The Luminary of Self. Represents vitality, ego, and the conscious will."
+    role_narrative: "Your essential nature is"
+    role_noun: "your core radiator of self, vitality, conscious will, and sovereign identity"
+    transit_theme: "current focus, light shining on a specific area, and the need to be seen"
+    semantics: "identity, core self, vitality, conscious will"
+    synthesis_transit: "current focus"
+    synthesis_natal: "core identity"
+    weights:
+      Identity: 0.5
+      Authority: 0.4
+      Agency: 0.3
+  Moon:
+    description: "The Luminary of Feeling. Represents emotions, instincts, and the subconscious."
+    role_narrative: "Your emotions are"
+    role_noun: "your emotional baseline, instincts, nurturing needs, and subconscious reflex"
+    transit_theme: "the shifting tide of mood, public sentiment, and immediate physical needs"
+    semantics: "emotions, instincts, inner needs"
+    synthesis_transit: "shifting mood"
+    synthesis_natal: "inner emotional needs"
+    weights:
+      Emotion: 0.5
+      Identity: 0.2
+  Mercury:
+    description: "The Messenger. Represents communication, intellect, and logic."
+    role_narrative: "Your intellect is"
+    role_noun: "your mental hardware, language style, logical processing, and data collection"
+    transit_theme: "the flow of news, local traffic, nervous energy, and specific details"
+    semantics: "thinking, perception, communication"
+    synthesis_transit: "mental energy"
+    synthesis_natal: "thinking and communication style"
+    weights:
+      Cognition: 0.5
+  Venus:
+    description: "The Lover. Represents attraction, beauty, values, and harmony."
+    role_narrative: "Your approach to love is"
+    role_noun: "your internal value system, aesthetic taste, and way of attracting connection"
+    transit_theme: "current desires, social lubricants, financial movement, and pleasure-seeking"
+    semantics: "values, attraction, relationships"
+    synthesis_transit: "social flow"
+    synthesis_natal: "values and way of connecting"
+    weights:
+      Harmony: 0.5
+      Materiality: 0.2
+  Mars:
+    description: "The Warrior. Represents action, drive, aggression, and desire."
+    role_narrative: "Your drive is"
+    role_noun: "your engine of assertion, physical drive, anger response, and competitive spirit"
+    transit_theme: "current heat, conflict points, the urge to start something, and raw energy"
+    semantics: "drive, action, assertion"
+    synthesis_transit: "direct action"
+    synthesis_natal: "assertion style"
+    weights:
+      Agency: 0.5
+      Intensity: 0.3
+  Jupiter:
+    description: "The Guru. Represents expansion, luck, philosophy, and abundance."
+    role_narrative: "Your growth is"
+    role_noun: "your capacity for faith, optimism, expansion, and finding meaning in experience"
+    transit_theme: "growth opportunities, lucky breaks, over-extension, and legal or philosophical shifts"
+    semantics: "growth, belief, meaning"
+    synthesis_transit: "growth opportunities"
+    synthesis_natal: "capacity for expansion"
+    weights:
+      Expansion: 0.5
+      Transcendence: 0.2
+  Saturn:
+    description: "The Taskmaster. Represents restriction, structure, time, and karma."
+    role_narrative: "Your sense of duty is"
+    role_noun: "your sense of responsibility, internal authority, fear-walls, and structural integrity"
+    transit_theme: "heavy lifting, reality checks, time management, and the need to solidify or trim"
+    semantics: "structure, limits, responsibility"
+    transit_action: "Current responsibility"
+    synthesis_transit: "reality check"
+    synthesis_natal: "structural backbone"
+    weights:
+      Structure: 0.5
+      Authority: 0.3
+  Uranus:
+    description: "The Awakener. Represents rebellion, innovation, and sudden change."
+    role_narrative: "Your individuality is"
+    role_noun: "your internal rebel, the urge for freedom, and capacity for sudden paradigm shifts"
+    transit_theme: "systemic shocks, technological leaps, sudden detachments, and collective awakening"
+    semantics: "change, freedom, disruption"
+    transit_action: "A sudden shift"
+    synthesis_transit: "sudden shift"
+    synthesis_natal: "inner genius"
+    weights:
+      Cognition: 0.3
+      Transformation: 0.3
+      Agency: 0.2
+  Neptune:
+    description: "The Mystic. Represents dreams, illusion, spirituality, and dissolution."
+    role_narrative: "Your dreams are"
+    role_noun: "your built-in relationship to imagination, faith, ideals, illusion, compassion, escapism"
+    transit_theme: "collective dreams dissolving, new myths forming, and the thinning of boundaries"
+    semantics: "imagination, ideals, dissolution"
+    transit_action: "The current collective mood"
+    synthesis_transit: "dreams"
+    synthesis_natal: "ideals and spiritual flow"
+    weights:
+      Transcendence: 0.5
+      Harmony: 0.2
+      Emotion: 0.2
+  Pluto:
+    description: "The Transformer. Represents power, regeneration, and the underworld."
+    role_narrative: "Your transformational drive is"
+    role_noun: "your deep psychological reservoir, capacity for total destruction and rebirth"
+    transit_theme: "slow-moving power shifts, uncovering secrets, and unavoidable transformation"
+    semantics: "power, intensity, transformation"
+    transit_action: "Unavoidable transformation"
+    synthesis_transit: "transformation"
+    synthesis_natal: "deep power"
+    weights:
+      Transformation: 0.5
+      Intensity: 0.5
+      Authority: 0.2
+
+signs:
+  Aries:
+    description: "The Ram. Cardinal Fire. Action-oriented, bold, and independent."
+    adjectives: "bold, direct, and impulsive"
+    weights:
+      Agency: 0.3
+      Identity: 0.2
+  Taurus:
+    description: "The Bull. Fixed Earth. Grounded, sensual, and persistent."
+    adjectives: "grounded, steady, and stubborn"
+    weights:
+      Materiality: 0.3
+      Harmony: 0.2
+      Structure: 0.1
+  Gemini:
+    description: "The Twins. Mutable Air. Curious, adaptable, and communicative."
+    adjectives: "curious, chatty, and scattered"
+    weights:
+      Cognition: 0.3
+      Agency: 0.1
+  Cancer:
+    description: "The Crab. Cardinal Water. Nurturing, protective, and emotional."
+    adjectives: "protective, moody, and caring"
+    weights:
+      Emotion: 0.3
+      Identity: 0.1
+  Leo:
+    description: "The Lion. Fixed Fire. Expressive, dramatic, and kingly."
+    adjectives: "expressive, dramatic, and radiant"
+    weights:
+      Identity: 0.3
+      Authority: 0.2
+  Virgo:
+    description: "The Virgin. Mutable Earth. Analytical, practical, and service-oriented."
+    adjectives: "precise, analytical, and critical"
+    weights:
+      Structure: 0.2
+      Cognition: 0.2
+      Materiality: 0.2
+  Libra:
+    description: "The Scales. Cardinal Air. Diplomatic, fair, and relationship-focused."
+    adjectives: "diplomatic, charming, and indecisive"
+    weights:
+      Harmony: 0.3
+      Cognition: 0.1
+  Scorpio:
+    description: "The Scorpion. Fixed Water. Intense, secretive, and transformative."
+    adjectives: "intense, secretive, and deep"
+    weights:
+      Intensity: 0.3
+      Transformation: 0.3
+      Emotion: 0.2
+  Sagittarius:
+    description: "The Archer. Mutable Fire. Adventurous, philosophical, and optimistic."
+    adjectives: "adventurous, blunt, and optimistic"
+    weights:
+      Expansion: 0.3
+      Cognition: 0.1
+      Agency: 0.2
+  Capricorn:
+    description: "The Goat. Cardinal Earth. Ambitious, disciplined, and traditional."
+    adjectives: "ambitious, serious, and disciplined"
+    weights:
+      Structure: 0.3
+      Authority: 0.3
+      Materiality: 0.2
+  Aquarius:
+    description: "The Water Bearer. Fixed Air. Innovative, humanitarian, and eccentric."
+    adjectives: "innovative, detached, and rebellious"
+    weights:
+      Structure: 0.1
+      Cognition: 0.3
+      Transformation: 0.1
+  Pisces:
+    description: "The Fish. Mutable Water. Dreamy, compassionate, and spiritual."
+    adjectives: "dreamy, empathetic, and elusive"
+    weights:
+      Transcendence: 0.3
+      Emotion: 0.2
+      Expansion: 0.2
+
+houses:
+  House1:
+    description: "The House of Self. Appearance, personality, and first impressions."
+    label: "Self-image"
+    synthesis: "self-image, physical presence, and the way you initiate"
+    context: "first impressions and self-image"
+    weights:
+      Identity: 0.3
+      Agency: 0.2
+  House2:
+    description: "The House of Value. Personal resources, money, and possessions."
+    label: "Finances"
+    synthesis: "finances, personal values, and sense of security"
+    context: "handling money and resources"
+    weights:
+      Materiality: 0.3
+  House3:
+    description: "The House of Communication. Siblings, short trips, and early learning."
+    label: "Communication"
+    synthesis: "communication, learning, and everyday interactions"
+    context: "communication and learning"
+    weights:
+      Cognition: 0.3
+      Agency: 0.1
+  House4:
+    description: "The House of Home. Family, roots, foundations, and private life."
+    label: "Home/Family"
+    synthesis: "home life, family foundations, and private self"
+    context: "home life and private foundations"
+    weights:
+      Emotion: 0.3
+      Structure: 0.1
+  House5:
+    description: "The House of Pleasure. Creativity, children, romance, and fun."
+    label: "Creativity/Romance"
+    synthesis: "creative expression, romance, and joyful play"
+    context: "romance, creativity, and fun"
+    weights:
+      Identity: 0.2
+      Agency: 0.1
+      Harmony: 0.1
+  House6:
+    description: "The House of Health. Daily routines, service, and wellness."
+    label: "Daily Routine"
+    synthesis: "daily routines, physical health, and acts of service"
+    context: "daily routines and work habits"
+    weights:
+      Structure: 0.2
+      Materiality: 0.2
+  House7:
+    description: "The House of Partnerships. Marriage, business contracts, and open enemies."
+    label: "Relationships"
+    synthesis: "close partnerships, one-on-one connections, and public relations"
+    context: "one-on-one relationships"
+    weights:
+      Harmony: 0.3
+      Identity: 0.1
+  House8:
+    description: "The House of Transformation. Shared resources, death, and intimacy."
+    label: "Intimacy"
+    synthesis: "shared resources, deep intimacy, and transformative shifts"
+    context: "intimacy and deep sharing"
+    weights:
+      Intensity: 0.3
+      Transformation: 0.3
+  House9:
+    description: "The House of Philosophy. Higher education, travel, and belief systems."
+    label: "Beliefs/Adventure"
+    synthesis: "higher learning, broad perspectives, and travel"
+    context: "exploring the big picture and beliefs"
+    weights:
+      Expansion: 0.3
+      Cognition: 0.2
+      Transcendence: 0.1
+  House10:
+    description: "The House of Career. Public reputation, authority, and life goals."
+    label: "Career/Public"
+    synthesis: "career, public reputation, and long-term goals"
+    context: "career and public reputation"
+    weights:
+      Authority: 0.3
+      Structure: 0.2
+      Agency: 0.1
+  House11:
+    description: "The House of Community. Friends, groups, and hopes for the future."
+    label: "Community"
+    synthesis: "community involvement, networks, and collective hopes"
+    context: "friendships and group activities"
+    weights:
+      Expansion: 0.2
+      Cognition: 0.2
+      Harmony: 0.1
+  House12:
+    description: "The House of Unconscious. Secrets, solitude, and spirituality."
+    label: "Unconscious"
+    synthesis: "unconscious patterns, solitude, and spiritual inner world"
+    context: "spirituality and the inner world"
+    weights:
+      Transcendence: 0.3
+      Transformation: 0.2
+      Emotion: 0.1
+
+aspects:
+  Conjunction:
+    angle: 0
+    orb: 8
+    verb: "powerfully fuses with"
+    theme: "concentration of power, a new cycle beginning, and two energies becoming one"
+    operator: "merge"
+    synthesis_verb: "is intensified and energized by"
+    coup: 1.0
+    qual: 1.0
+  Opposition:
+    angle: 180
+    orb: 8
+    verb: "directly mirrors the tension in"
+    theme: "external mirror, polar tension, and the need to find a middle ground"
+    operator: "polarize"
+    synthesis_verb: "is pulled into a tense awareness by"
+    coup: 0.9
+    qual: -1.0
+  Trine:
+    angle: 120
+    orb: 8
+    verb: "effortlessly flows into"
+    theme: "effortless flow, ease of expression, and supports without needing work"
+    operator: "flow"
+    synthesis_verb: "is effortlessly supported by"
+    coup: 0.7
+    qual: 1.0
+  Square:
+    angle: 90
+    orb: 8
+    verb: "proactively challenges"
+    theme: "friction that forces growth, internal crisis, and the pressure to take action"
+    operator: "tension"
+    synthesis_verb: "is challenged by the pressure of"
+    coup: 0.8
+    qual: -0.8
+  Sextile:
+    angle: 60
+    orb: 6
+    verb: "harmoniously activates"
+    theme: "opportunity, gentle activation, and requires awareness to use"
+    operator: "opportunity"
+    synthesis_verb: "finds an easy opportunity through"
+    coup: 0.5
+    qual: 0.8
+
+nature_resonances:
+  Agency:
+    Agency: 0.2
+    Harmony: -0.2
+    Emotion: -0.1
+    Transcendence: -0.2
+  Cognition:
+    Cognition: 0.2
+    Emotion: -0.3
+    Intensity: -0.1
+    Transcendence: -0.1
+  Emotion:
+    Emotion: 0.2
+    Cognition: -0.3
+    Structure: -0.1
+    Agency: -0.1
+  Harmony:
+    Harmony: 0.2
+    Agency: -0.2
+    Intensity: -0.3
+  Expansion:
+    Expansion: 0.2
+    Structure: -0.2
+    Materiality: -0.1
+  Structure:
+    Structure: 0.2
+    Expansion: -0.2
+    Transformation: -0.1
+  Intensity:
+    Intensity: 0.2
+    Harmony: -0.3
+    Transcendence: -0.2
+  Transcendence:
+    Transcendence: 0.4
+    Agency: -0.2
+    Materiality: -0.4
+    Cognition: -0.1
+  Materiality:
+    Materiality: 0.2
+    Transcendence: -0.4
+    Expansion: -0.1
+  Identity:
+    Identity: 0.2
+    Transcendence: -0.1
+  Transformation:
+    Transformation: 0.2
+    Structure: -0.1
+    Harmony: -0.1
+  Authority:
+    Authority: 0.2
+    Agency: 0.1
+    Structure: 0.1
+
